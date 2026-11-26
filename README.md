@@ -15,6 +15,10 @@ San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel
 - **Compliance and release risk:** change control, validation evidence, audit logging and policy checks in CI; roadmaps, SOPs, release strategy and risk mitigation for code changes.
 - **AI-native engineering:** upskilling teams to work with AI; spec-driven development, custom coding agents and skills, shared repository standards; Amazon Bedrock, RAG, agent workflows and MCP integrations with human oversight.
 
+## How I lead technical work
+
+[lead-engineering-rfcs](https://github.com/cloud-platform-core/lead-engineering-rfcs) is a lightweight RFC process with a template, a worked example and an implementation spec with testable acceptance criteria. The example organization is fictional.
+
 ## Platforms at scale (Genentech)
 
 Built **FireDB** and **Sunrise**, internal self-serve analysis platforms for 500+ scientists and research staff, handling petabyte-scale genomic and clinical data.
