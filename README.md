@@ -21,14 +21,14 @@ Designed and operated genomic data pipelines scaling to 60,000+ parallel EC2 ins
 |---|---|
 | Languages | Python, Perl, SQL, Bash, Java, Go |
 | ML / AI | LangChain, multi-agent frameworks (picoAgents), LLM APIs (Anthropic, OpenAI) |
-| Cloud & Infra | AWS (EC2, S3, Batch, Lambda et al.), IaC, CI/CD, Docker |
-| Data | PostgreSQL, MySQL |
+| Cloud & Infra | AWS (EC2, S3, Batch, Lambda et al.), IaC, CI/CD, Docker, Terraform |
+| Data | PostgreSQL, MySQL, MongoDB, |
 
 ---
 
 ## Background
 
-- **Genentech / Roche** — Acting Director, Research Software Engineering. Built AI-supported workflows for genomics at scale. Scaled distributed compute to 60K+ parallel AWS EC2 nodes, including GPU.
+- **Genentech / Roche** — Research Software Engineering. Built AI-supported workflows for genomics at scale. Scaled distributed compute to 75K+ parallel AWS EC2 nodes, including GPU.
 - **EMBL · Sanger Institute · Max Planck Institute** — Early-career bioinformatics engineering across genome analysis, variant pipelines, and scientific data infrastructure.
 
 I'm particularly drawn to problems where rigorous engineering meets scientific ambiguity — where the data is messy, the domain is deep, and getting it right actually matters for patients.
