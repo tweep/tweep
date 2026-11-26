@@ -17,7 +17,7 @@ San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel
 
 ## How I lead technical work
 
-[lead-engineering-rfcs](https://github.com/cloud-platform-core/lead-engineering-rfcs) is a lightweight RFC process with a template, a worked example and an implementation spec with testable acceptance criteria. The example organization is fictional.
+[How technical decisions flow](https://github.com/cloud-platform-core) shows an RFC process with a worked example, draft technology guidelines and an architecture review charter. The example organization is fictional.
 
 ## Platforms at scale (Genentech)
 
