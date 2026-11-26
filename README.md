@@ -48,14 +48,6 @@ Built **FireDB** and **Sunrise**, internal self-serve analysis platforms for 500
 | Languages | Python (FastAPI), Go, Bash, Perl, SQL, Java |
 | Data | PostgreSQL, MySQL, MongoDB |
 
-## Public code
-
-Most of my platform, SRE, CI/CD and DevOps work belongs to my employers, so it isn't published here. The public code below is earlier open-source work.
-
-- [Ensembl eHive](https://github.com/Ensembl/ensembl-hive/pull/95): merged bug fix (2019)
-- [cBioPortal](https://github.com/cBioPortal/cbioportal/pull/7503): merged Perl environment fix (2020)
-- [ensembl-hive-slurm](https://github.com/tweep/ensembl-hive-slurm): extended SLURM scheduler support for eHive, including out-of-memory and time-limit handling; Ensembl's copy is forked from this one
-
 ## Background
 
 15+ years of industry experience, plus research.
