@@ -6,7 +6,7 @@ I design and deliver cloud platforms and AI systems for multimodal biomedical da
 
 San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel/)
 
-## Now at Gilead: platform engineering in a regulated (GxP) environment
+## Now at Gilead: cloud platform engineering in a regulated (GxP) environment
 
 - **Technical direction:** working with customers and business partners to turn needs into requirements, MVPs and technical specs with acceptance criteria; guiding contractors and distributed engineers through RFCs and code review.
 - **Infrastructure as code and CI/CD:** Terraform and GitHub Actions across dev, test and production, with plan summaries in pull requests, approval gates and versioned, digest-pinned container releases.
