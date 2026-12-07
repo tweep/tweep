@@ -6,7 +6,7 @@ I design and deliver cloud platforms and AI systems for multimodal biomedical da
 
 San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel/)
 
-## Now at Gilead: cloud platform engineering in a regulated (GxP) environment
+## Now at [Gilead](https://www.gilead.com): cloud platform engineering + security in a regulated (GxP) environment
 
 - **Technical direction:** working with customers and business partners to turn needs into requirements, MVPs and technical specs with acceptance criteria; guiding contractors and distributed engineers through RFCs and code review.
 - **Infrastructure as code and CI/CD:** Terraform and GitHub Actions across dev, test and production, with plan summaries in pull requests, approval gates and versioned, digest-pinned container releases.
@@ -52,7 +52,7 @@ Built **FireDB** and **Sunrise**, internal self-serve analysis platforms for 500
 
 15+ years of industry experience, plus research.
 
-- **Genentech / Roche**: Research Software Engineering. Built AI-supported workflows for genomics at scale.
-- **[EMBL-EBI](https://www.ebi.ac.uk/) · [Wellcome Sanger Institute](https://www.sanger.ac.uk/) · [Max Planck Institute](https://www.mpg.de/en)**: Early-career bioinformatics research and engineering across genome analysis, variant pipelines and scientific data infrastructure.
+- **[Genentech / Roche](https://www.gene.com)**: Research Software Engineering. Built AI-supported workflows for genomics at scale.
+- **[EnsEMBL](https://www.ensembl.org/) · [EMBL-EBI](https://www.ebi.ac.uk/) · [Wellcome Sanger Institute](https://www.sanger.ac.uk/) · [Max Planck Institute](https://www.molgen.mpg.de/en)**: Early-career bioinformatics research and engineering across genome analysis, variant pipelines and scientific data infrastructure.
 
 I'm particularly drawn to problems where rigorous engineering meets scientific ambiguity: where the data is messy, the domain is deep, and getting it right actually matters for patients.
