@@ -17,7 +17,7 @@ San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel
 
 ## How I lead technical work
 
-[How technical decisions flow](https://github.com/cloud-platform-core) shows an RFC process with a worked example, draft technology guidelines and an architecture review charter. The example organization is fictional.
+[How technical decisions flow](https://github.com/cloud-platform-core/tl-rfcs) shows an RFC process with a worked example, draft technology guidelines and an architecture review charter. The example organization is fictional.
 
 ## Platforms at scale (Genentech)
 
