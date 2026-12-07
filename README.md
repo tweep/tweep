@@ -6,7 +6,7 @@ I design and deliver cloud platforms and AI systems for multimodal biomedical da
 
 San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel/)
 
-## Now at [Gilead](https://www.gilead.com): cloud platform engineering + security in a regulated (GxP) environment
+## Now: [Gilead](https://www.gilead.com): cloud platform engineering + security in regulated, clinical (GxP) environments
 
 - **Technical direction:** working with customers and business partners to turn needs into requirements, MVPs and technical specs with acceptance criteria; guiding contractors and distributed engineers through RFCs and code review.
 - **Infrastructure as code and CI/CD:** Terraform and GitHub Actions across dev, test and production, with plan summaries in pull requests, approval gates and versioned, digest-pinned container releases.
@@ -21,7 +21,7 @@ San Francisco Bay Area · [LinkedIn](https://www.linkedin.com/in/janhinnerkvogel
 
 ## Platforms at scale (Genentech)
 
-Built **FireDB** and **Sunrise**, internal self-serve analysis platforms for 500+ scientists and research staff, handling petabyte-scale genomic and clinical data.
+Built **FireDB** and **Sunrise**, internal cloud-based self-serve analysis platforms for 500+ scientists and research staff, handling petabyte-scale genomic and clinical data.
 
 - **Architecture:** Sunrise was architected around [GA4GH](https://www.ga4gh.org/) (Global Alliance for Genomics and Health) standards.
 - **Multimodal data:** worked with genomics and imaging data.
